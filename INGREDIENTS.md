@@ -34,6 +34,10 @@ through shipyard, and is signed with the organization's key (`updater/ed25519_ke
 
 - self-upstream-date
 
+## Trust
+
+- trust: none: disk-image codecs; no TLS
+
 ## Conformance deviations
 
 - install-path:Library/Plug-ins/DiskImages/DMGCodecs.plugin*: DiskImages.framework loads CFPlugIns only from Library/Plug-ins/DiskImages; the manifest's outside lists the bundle, so uninstall removes it
