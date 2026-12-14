@@ -1,0 +1,1 @@
+Releases now publish whenever this codec bundle's own code changes, not only when its upstream state changes.
